@@ -1,12 +1,8 @@
 <div align="center">
 
-# Nahom Taye Abdissa
-
-### Mobile & Backend Developer
+# Mobile & Backend Developer
 
 Flutter applications · Django APIs · Database development
-
-Addis Ababa, Ethiopia
 
 [Explore my projects](https://github.com/Nahom-Ta?tab=repositories) · [Featured mobile app](https://github.com/Nahom-Ta/Event_booking_app) · [Backend projects](https://github.com/Nahom-Ta/Alx_DjangoLearnLab)
 
@@ -18,7 +14,7 @@ Addis Ababa, Ethiopia
 
 I build mobile applications with Flutter and backend services with Python and Django. My projects cover event booking, blogging, and social media APIs, with a focus on connecting useful interfaces to clear, well-structured backend functionality.
 
-I’m continuing to develop my skills in API design, authentication, database modeling, and application security through hands-on projects and ALX backend coursework.
+I’m continuing to develop my skills in API design, authentication, database modeling, and application security through hands-on projects.
 
 ## Selected projects
 
